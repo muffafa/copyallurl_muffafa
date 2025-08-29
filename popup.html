@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Copy All URLs - Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="icons/icon32.png" alt="Copy All URLs" class="icon">
+      <h1>Copy All URLs</h1>
+    </div>
+    
+    <div class="actions">
+      <button id="copyNow" class="primary-btn">
+        <span class="btn-icon">📋</span>
+        Copy All URLs Now
+      </button>
+    </div>
+    
+    <div class="settings">
+      <h2>Settings</h2>
+      
+      <div class="setting-group">
+        <label for="format">Output Format:</label>
+        <select id="format">
+          <option value="plain">Plain Text (URLs only)</option>
+          <option value="json">JSON Format</option>
+          <option value="html">HTML Links</option>
+        </select>
+      </div>
+      
+      <div class="setting-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="includeTitle">
+          <span class="checkmark"></span>
+          Include page titles
+        </label>
+      </div>
+      
+      <div class="setting-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="filterChromeUrls" checked>
+          <span class="checkmark"></span>
+          Filter out browser internal URLs
+        </label>
+      </div>
+      
+      <div class="setting-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="includeEmptyUrls">
+          <span class="checkmark"></span>
+          Include tabs without URLs
+        </label>
+      </div>
+    </div>
+    
+    <div class="status" id="status"></div>
+    
+    <div class="footer">
+      <div class="info">
+        <p>Click the toolbar button or "Copy All URLs Now" to collect all open tab URLs</p>
+        <p><small>Version 1.0.0</small></p>
+      </div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

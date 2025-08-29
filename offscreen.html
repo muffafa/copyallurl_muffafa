@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Copy All URLs - Offscreen</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    #clipboard-helper {
+      position: fixed !important;
+      top: 0 !important;
+      left: 0 !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      border: none !important;
+      outline: none !important;
+      background: transparent !important;
+      opacity: 0 !important;
+      z-index: -1 !important;
+      pointer-events: none !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Pre-existing textarea for clipboard operations -->
+  <textarea id="clipboard-helper" aria-hidden="true" tabindex="-1" readonly></textarea>
+  
+  <!-- Invisible button for user activation simulation -->
+  <button id="activation-helper" style="position: fixed; top: -100px; left: -100px; opacity: 0; pointer-events: none;"></button>
+  
+  <script src="offscreen.js"></script>
+</body>
+</html>
